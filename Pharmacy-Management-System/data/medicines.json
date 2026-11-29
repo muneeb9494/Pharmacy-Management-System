@@ -55,6 +55,41 @@
             "S_price": 30.0,
             "Batch": "pe1",
             "Quantity": 90
+        },
+        {
+            "Name": "CAC 1000",
+            "P_Price": 10.0,
+            "S_price": 20.0,
+            "Batch": "ca1",
+            "Quantity": 90
+        },
+        {
+            "Name": "Panadol Night",
+            "P_Price": 13.0,
+            "S_price": 25.0,
+            "Batch": "pn1",
+            "Quantity": 50
+        },
+        {
+            "Name": "actim",
+            "P_Price": 5.0,
+            "S_price": 20.0,
+            "Batch": "ac1",
+            "Quantity": 100
+        },
+        {
+            "Name": "actim 10 mg",
+            "P_Price": 10.0,
+            "S_price": 30.0,
+            "Batch": "ac2",
+            "Quantity": 50
+        },
+        {
+            "Name": "actim 20 mg",
+            "P_Price": 20.0,
+            "S_price": 40.0,
+            "Batch": "ac3",
+            "Quantity": 150
         }
     ]
 }
