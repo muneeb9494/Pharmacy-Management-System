@@ -1,0 +1,38 @@
+[
+    {
+        "Sale_ID": 1,
+        "Name": "brufen",
+        "Batch": "br1",
+        "S_price": 30,
+        "Quantity": 5,
+        "Total": 150,
+        "Date": "2026-11-28 04:23:50"
+    },
+    {
+        "Sale_ID": 2,
+        "Name": "brufen",
+        "Batch": "br1",
+        "S_price": 30,
+        "Quantity": 2,
+        "Total": 60,
+        "Date": "2026-11-28 04:25:27"
+    },
+    {
+        "Sale_ID": 3,
+        "Name": "nexum",
+        "Batch": "ne1",
+        "S_price": 23.0,
+        "Quantity": 50,
+        "Total": 1150.0,
+        "Date": "2026-11-28 04:47:35"
+    },
+    {
+        "Sale_ID": 4,
+        "Name": "airex",
+        "Batch": "ai1",
+        "S_price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-11-28 04:57:10"
+    }
+]

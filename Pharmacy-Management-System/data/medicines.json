@@ -30,10 +30,24 @@
         },
         {
             "Name": "brufen",
-            "P_Price": 20,
+            "P_Price": 30.0,
             "S_price": 30,
             "Batch": "br1",
-            "Quantity": 100
+            "Quantity": 103
+        },
+        {
+            "Name": "nexum",
+            "P_Price": 13.0,
+            "S_price": 23.0,
+            "Batch": "ne1",
+            "Quantity": 50
+        },
+        {
+            "Name": "airex",
+            "P_Price": 20.0,
+            "S_price": 20.0,
+            "Batch": "ai1",
+            "Quantity": 20
         }
     ]
 }

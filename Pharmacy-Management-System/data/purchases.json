@@ -7,5 +7,59 @@
         "Quantity": 70,
         "Total": 2310.0,
         "Date": "2026-11-28 03:00:42"
+    },
+    {
+        "Purchase_ID": 2,
+        "Name": "brufen",
+        "Batch": "br1",
+        "P_Price": 30.0,
+        "Quantity": 100,
+        "Total": 3000.0,
+        "Date": "2026-11-28 04:41:39"
+    },
+    {
+        "Purchase_ID": 3,
+        "Name": "nexum",
+        "Batch": "ne1",
+        "P_Price": 13.0,
+        "Quantity": 100,
+        "Total": 1300.0,
+        "Date": "2026-11-28 04:42:52"
+    },
+    {
+        "Purchase_ID": 4,
+        "Name": "nexum",
+        "Batch": "ne2",
+        "P_Price": 15.0,
+        "Quantity": 90,
+        "Total": 1350.0,
+        "Date": "2026-11-28 04:43:25"
+    },
+    {
+        "Purchase_ID": 5,
+        "Name": "nexum",
+        "Batch": "ne2",
+        "P_Price": 30.0,
+        "Quantity": 200,
+        "Total": 6000.0,
+        "Date": "2026-11-28 04:43:51"
+    },
+    {
+        "Purchase_ID": 6,
+        "Name": "airex",
+        "Batch": "ai1",
+        "P_Price": 10.0,
+        "Quantity": 20,
+        "Total": 200.0,
+        "Date": "2026-11-28 04:56:10"
+    },
+    {
+        "Purchase_ID": 7,
+        "Name": "airex",
+        "Batch": "ai1",
+        "P_Price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-11-28 04:56:37"
     }
 ]
