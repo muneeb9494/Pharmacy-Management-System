@@ -64,3 +64,54 @@ def New_Medicine():
         with open("Pharmacy-Management-System/data/medicines.json", "w") as f:
             json.dump(medicines, f, indent=4)
         print("Medicine added successfully")
+
+
+def Get_Integer(message):
+
+    while True:
+        try:
+            value = int(input(message))
+
+            if value <= 0:
+                print("Please enter a positive number")
+            else:
+                return value
+
+        except ValueError:
+            print("Invalid input! Please enter a whole number.")
+
+
+def Get_Float(message):
+
+    while True:
+        try:
+            value = float(input(message))
+
+            if value <= 0:
+                print("Please enter a positive amount")
+            else:
+                return value
+
+        except ValueError:
+            print("Invalid input! Please enter a valid number.")
+
+
+def Load_JSON(file_path, default_value):
+
+    try:
+        with open(file_path, "r") as f:
+            data = json.load(f)
+
+            if data is None:
+                return default_value
+
+            return data
+
+    except FileNotFoundError:
+        print("File not found:", file_path)
+        return default_value
+
+    except json.JSONDecodeError:
+        print("JSON file is empty or invalid:", file_path)
+        return default_value
+

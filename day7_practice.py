@@ -18,8 +18,8 @@ def Purchase_Medicine():
             medicine = med
             break
 
-    P_Price = float(input("Enter purchase price: "))
-    Quantity = int(input("Enter purchased quantity: "))
+    P_Price = functions.Get_Float("Enter purchase price: ")
+    Quantity = functions.Get_Integer("Enter purchased quantity: ")
 
     if P_Price <= 0 or Quantity <= 0:
         print("Please enter valid purchase price and quantity")
@@ -33,7 +33,7 @@ def Purchase_Medicine():
         print("Existing medicine stock updated!")
 
     else:
-        S_Price = float(input("Enter selling price: "))
+        S_Price = functions.Get_Float("Enter selling price: ")
 
         if S_Price <= 0:
             print("Please enter a valid selling price")
@@ -97,8 +97,7 @@ def Sell_Medicine():
     print("Available quantity:", medicine["Quantity"])
     print("Selling price:", medicine["S_price"])
 
-    req_quantity = int(input("Enter quantity to sell: "))
-
+    req_quantity = functions.Get_Integer("Enter quantity to sell: ")
     if req_quantity <= 0:
         print("Please enter a valid quantity")
         return

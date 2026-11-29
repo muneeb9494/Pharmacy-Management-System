@@ -48,6 +48,13 @@
             "S_price": 20.0,
             "Batch": "ai1",
             "Quantity": 20
+        },
+        {
+            "Name": "panadol extra",
+            "P_Price": 20.0,
+            "S_price": 30.0,
+            "Batch": "pe1",
+            "Quantity": 90
         }
     ]
 }

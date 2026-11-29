@@ -34,5 +34,23 @@
         "Quantity": 100,
         "Total": 2000.0,
         "Date": "2026-11-28 04:57:10"
+    },
+    {
+        "Sale_ID": 5,
+        "Name": "panadol extra",
+        "Batch": "pe1",
+        "S_price": 30.0,
+        "Quantity": 5,
+        "Total": 150.0,
+        "Date": "2026-11-29 14:46:14"
+    },
+    {
+        "Sale_ID": 6,
+        "Name": "panadol extra",
+        "Batch": "pe1",
+        "S_price": 30.0,
+        "Quantity": 5,
+        "Total": 150.0,
+        "Date": "2026-11-29 14:46:53"
     }
 ]
