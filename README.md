@@ -1,86 +1,110 @@
-# Pharmacy-Management-System
-Project Overview
+# Pharmacy Management System
 
-The Pharmacy Management System is a Python application which is designed to help with the management of medicine stock, purchases, sales and pharmacy reports.
+## Project Overview
+
+The Pharmacy Management System is a Python application designed to help manage medicine inventory, purchases, sales and pharmacy reports.
 
 The application provides two interfaces:
 
-    Command-Line Interface (CLI)
+- **Command-Line Interface (CLI)**
+- **Graphical User Interface (GUI)** developed using Tkinter
 
-    Graphical User Interface (GUI) developed using Tkinter
+The system uses JSON files to store and manage application data.
 
-The system uses JSON files to store and manage the data.
+## Features
 
-Features
+- **Medicine Inventory:** View available medicines and their details.
+- **Purchase Medicine:** Add new medicines or increase the quantity of existing stock.
+- **Sell Medicine:** Sell medicines and automatically update available stock.
+- **Purchase Records:** Save purchase transaction details.
+- **Sales Records:** Save sales transaction details.
+- **Reports:** Display total purchase amounts, total sales amounts and transaction counts.
+- **Input Validation:** Validate user input and prevent invalid quantities and prices.
 
-    Medicine Inventory: See what medicines are available and their details.
+## Technologies Used
 
-    Purchase Medicine: to add new medicines or to increase the quantity of existing stock.
+- Python 3
+- Tkinter
+- JSON
+- PyCharm
+- Git and GitHub
 
-    Sell Medicine: Sell medicines and have the available stock updated automatically.
+## Project Structure
 
-    Purchase Records: Store purchase transaction details.
+```text
+Pharmacy-Management-System/
+│
+├── Pharmacy-Management-System/
+│   ├── data/
+│   │   ├── medicines.json
+│   │   ├── purchases.json
+│   │   └── sales.json
+│   │
+│   └── gui/
+│       └── app.py
+│
+├── functions.py
+├── day7_practice.py
+├── day8_practice.py
+├── README.md
+└── .gitignore
+```
 
-    Sales Records: Store sales transaction data.
+*The structure above shows the main application files. Other practice files may also be included in the repository.*
 
-    Reports: Display total purchase amounts, total sales amounts and number of transactions.
+## How to Run the Project
 
-    Input validation: validate the user's input and prevent invalid quantities and prices.
+### Requirements
 
-Technologies Used
+- Python 3.x
+- PyCharm or another Python IDE
 
-    Python
+### Running the CLI Application
 
-    Tkinter
+1. Open the project in PyCharm.
+2. Open `day7_practice.py`.
+3. Make sure the project root is the working directory.
+4. Run the program.
 
-    JSON
+### Running the GUI Application
 
-    PyCharm
+1. Open the project in PyCharm.
+2. Open `Pharmacy-Management-System/gui/app.py`.
+3. Configure the working directory so the application can access the JSON data files.
+4. Run the program.
 
-    Git and GitHub
-
-How to Run the Project
-
-Requirements
-
-    Python 3.x
-
-    PyCharm or another Python IDE
-
-Running the CLI Application
-
-    Open the project in PyCharm.
-
-    Open the CLI app file (day7_practice).
-
-    Run the program.
-
-Running the GUI Application
-
-    Open the project in PyCharm.
-
-    Open the gui/app.py file.
-
-    Run the application.
-
-Ensure the working directory is correctly configured so that the app can get to the JSON data files.
-
-Data Storage
+## Data Storage
 
 The application uses JSON files for data storage:
 
-    medicines.json stores medicine inventory.
+- `medicines.json` stores medicine inventory.
+- `purchases.json` stores purchase transactions.
+- `sales.json` stores sales transactions.
 
-    purchases.json stores purchase transactions.
+## Testing
 
-    sales.json stores sales transactions.
+The application was tested through different scenarios, including:
 
-Project Purpose
+- Adding new medicines.
+- Updating existing stock quantities.
+- Selling medicines.
+- Checking available stock.
+- Recording purchase and sales transactions.
+- Testing invalid quantities and prices.
+- Checking purchase and sales reports.
 
-    This was part of  coursework project to get some practice in Python programming, file handling, data handling, input validation and GUI development.
+## Project Purpose
 
-Author
+This project was developed as part of a coursework assignment to practise Python programming, file handling, data management, input validation and graphical user interface development.
 
-Name: Muhammad Muneeb
+## Author
 
-Project: Pharmacy Management System
+**Name:** Muhammad Muneeb
+
+**Project:** Pharmacy Management System
+
+## GenAI Acknowledgement
+
+ChatGPT (OpenAI) was used during development for programming guidance, explanations, debugging assistance and support with GitHub documentation.
+
+The student is responsible for reviewing, testing and understanding the submitted work. The use of GenAI is acknowledged in accordance with the coursework requirements.
