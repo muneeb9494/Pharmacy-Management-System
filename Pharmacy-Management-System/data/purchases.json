@@ -124,5 +124,23 @@
         "Quantity": 150,
         "Total": 3000.0,
         "Date": "2026-11-29 16:24:30"
+    },
+    {
+        "Purchase_ID": 15,
+        "Name": "Lacolep",
+        "Batch": "la1",
+        "P_Price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-12-02 09:32:27"
+    },
+    {
+        "Purchase_ID": "P20261202093413258083",
+        "Name": "Lacolep syp",
+        "Batch": "LA1",
+        "P_Price": 10.0,
+        "Quantity": 100,
+        "Total": 1000.0,
+        "Date": "2026-12-02 09:34:13"
     }
 ]

@@ -90,6 +90,13 @@
             "S_price": 40.0,
             "Batch": "ac3",
             "Quantity": 150
+        },
+        {
+            "Name": "Lacolep",
+            "P_Price": 20.0,
+            "S_price": 50.0,
+            "Batch": "la1",
+            "Quantity": 60
         }
     ]
 }

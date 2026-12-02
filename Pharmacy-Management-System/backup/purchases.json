@@ -1,0 +1,146 @@
+[
+    {
+        "Purchase_ID": 1,
+        "Name": "calpol",
+        "Batch": "ca2",
+        "P_Price": 33.0,
+        "Quantity": 70,
+        "Total": 2310.0,
+        "Date": "2026-11-28 03:00:42"
+    },
+    {
+        "Purchase_ID": 2,
+        "Name": "brufen",
+        "Batch": "br1",
+        "P_Price": 30.0,
+        "Quantity": 100,
+        "Total": 3000.0,
+        "Date": "2026-11-28 04:41:39"
+    },
+    {
+        "Purchase_ID": 3,
+        "Name": "nexum",
+        "Batch": "ne1",
+        "P_Price": 13.0,
+        "Quantity": 100,
+        "Total": 1300.0,
+        "Date": "2026-11-28 04:42:52"
+    },
+    {
+        "Purchase_ID": 4,
+        "Name": "nexum",
+        "Batch": "ne2",
+        "P_Price": 15.0,
+        "Quantity": 90,
+        "Total": 1350.0,
+        "Date": "2026-11-28 04:43:25"
+    },
+    {
+        "Purchase_ID": 5,
+        "Name": "nexum",
+        "Batch": "ne2",
+        "P_Price": 30.0,
+        "Quantity": 200,
+        "Total": 6000.0,
+        "Date": "2026-11-28 04:43:51"
+    },
+    {
+        "Purchase_ID": 6,
+        "Name": "airex",
+        "Batch": "ai1",
+        "P_Price": 10.0,
+        "Quantity": 20,
+        "Total": 200.0,
+        "Date": "2026-11-28 04:56:10"
+    },
+    {
+        "Purchase_ID": 7,
+        "Name": "airex",
+        "Batch": "ai1",
+        "P_Price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-11-28 04:56:37"
+    },
+    {
+        "Purchase_ID": 8,
+        "Name": "panadol extra",
+        "Batch": "pe1",
+        "P_Price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-11-29 14:45:31"
+    },
+    {
+        "Purchase_ID": "P20261129160542955178",
+        "Name": "CAC 1000",
+        "Batch": "ca1",
+        "P_Price": 10.0,
+        "Quantity": 100,
+        "Total": 1000.0,
+        "Date": "2026-11-29 16:05:42"
+    },
+    {
+        "Purchase_ID": "P20261129160638926663",
+        "Name": "CAC 1000",
+        "Batch": "ca1",
+        "P_Price": 10.0,
+        "Quantity": 100,
+        "Total": 1000.0,
+        "Date": "2026-11-29 16:06:38"
+    },
+    {
+        "Purchase_ID": "P20261129160737791831",
+        "Name": "Panadol Night",
+        "Batch": "pn1",
+        "P_Price": 13.0,
+        "Quantity": 50,
+        "Total": 650.0,
+        "Date": "2026-11-29 16:07:37"
+    },
+    {
+        "Purchase_ID": "P20261129162319018143",
+        "Name": "actim",
+        "Batch": "ac1",
+        "P_Price": 5.0,
+        "Quantity": 100,
+        "Total": 500.0,
+        "Date": "2026-11-29 16:23:19"
+    },
+    {
+        "Purchase_ID": "P20261129162352056590",
+        "Name": "actim 10 mg",
+        "Batch": "ac2",
+        "P_Price": 10.0,
+        "Quantity": 50,
+        "Total": 500.0,
+        "Date": "2026-11-29 16:23:52"
+    },
+    {
+        "Purchase_ID": "P20261129162430237454",
+        "Name": "actim 20 mg",
+        "Batch": "ac3",
+        "P_Price": 20.0,
+        "Quantity": 150,
+        "Total": 3000.0,
+        "Date": "2026-11-29 16:24:30"
+    },
+    {
+        "Purchase_ID": 15,
+        "Name": "Lacolep",
+        "Batch": "la1",
+        "P_Price": 20.0,
+        "Quantity": 100,
+        "Total": 2000.0,
+        "Date": "2026-12-02 09:32:27"
+    },
+    {
+        "Purchase_ID": "P20261202093413258083",
+        "Name": "Lacolep syp",
+        "Batch": "LA1",
+        "P_Price": 10.0,
+        "Quantity": 100,
+        "Total": 1000.0,
+        "Date": "2026-12-02 09:34:13"
+    }
+]

@@ -70,5 +70,23 @@
         "Quantity": 100,
         "Total": 2000.0,
         "Date": "2026-11-29 16:22:19"
+    },
+    {
+        "Sale_ID": 9,
+        "Name": "Lacolep",
+        "Batch": "la1",
+        "S_price": 50.0,
+        "Quantity": 40,
+        "Total": 2000.0,
+        "Date": "2026-12-02 09:32:44"
+    },
+    {
+        "Sale_ID": "S20261202093439503274",
+        "Name": "Lacolep",
+        "Batch": "la1",
+        "S_price": 50.0,
+        "Quantity": 100,
+        "Total": 5000.0,
+        "Date": "2026-12-02 09:34:39"
     }
 ]
