@@ -97,6 +97,20 @@
             "S_price": 50.0,
             "Batch": "la1",
             "Quantity": 60
+        },
+        {
+            "Name": "aspirine",
+            "P_Price": 5.0,
+            "S_price": 30.0,
+            "Batch": "as1",
+            "Quantity": 20
+        },
+        {
+            "Name": "nurofen",
+            "P_Price": 2.0,
+            "S_price": 20.0,
+            "Batch": "nu2",
+            "Quantity": 10
         }
     ]
 }

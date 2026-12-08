@@ -1,4 +1,4 @@
-
+# AI Assistance: ChatGPT (OpenAI) was used for programming guidance, code suggestions, debugging, and understanding Python concepts during development.
 import tkinter as tk
 import json
 from tkinter import ttk, messagebox
