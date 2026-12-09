@@ -111,6 +111,20 @@
             "S_price": 20.0,
             "Batch": "nu2",
             "Quantity": 10
+        },
+        {
+            "Name": "gaviscon",
+            "P_Price": 5.0,
+            "S_price": 25.0,
+            "Batch": "ga1",
+            "Quantity": 50
+        },
+        {
+            "Name": "strepsile",
+            "P_Price": 10.0,
+            "S_price": 30.0,
+            "Batch": "st1",
+            "Quantity": 78
         }
     ]
 }

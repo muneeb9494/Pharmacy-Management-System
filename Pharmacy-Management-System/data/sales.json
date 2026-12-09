@@ -106,5 +106,23 @@
         "Quantity": 70,
         "Total": 1400.0,
         "Date": "2026-12-08 11:06:15"
+    },
+    {
+        "Sale_ID": 13,
+        "Name": "gaviscon",
+        "Batch": "ga1",
+        "S_price": 25.0,
+        "Quantity": 50,
+        "Total": 1250.0,
+        "Date": "2026-12-08 11:31:45"
+    },
+    {
+        "Sale_ID": "S20261208113404314109",
+        "Name": "strepsile",
+        "Batch": "st1",
+        "S_price": 30.0,
+        "Quantity": 22,
+        "Total": 660.0,
+        "Date": "2026-12-08 11:34:04"
     }
 ]

@@ -160,5 +160,23 @@
         "Quantity": 80,
         "Total": 160.0,
         "Date": "2026-12-08 11:05:38"
+    },
+    {
+        "Purchase_ID": 19,
+        "Name": "gaviscon",
+        "Batch": "ga1",
+        "P_Price": 5.0,
+        "Quantity": 100,
+        "Total": 500.0,
+        "Date": "2026-12-08 11:31:09"
+    },
+    {
+        "Purchase_ID": "P20261208113313034459",
+        "Name": "strepsile",
+        "Batch": "st1",
+        "P_Price": 10.0,
+        "Quantity": 100,
+        "Total": 1000.0,
+        "Date": "2026-12-08 11:33:13"
     }
 ]
