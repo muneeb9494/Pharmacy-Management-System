@@ -97,14 +97,15 @@ The application was tested through different scenarios, including:
 
 This project was developed as part of a coursework assignment to practise Python programming, file handling, data management, input validation and graphical user interface development.
 
+## GenAI Acknowledgement
+ChatGPT (OpenAI) was used during development for programming guidance, explanations, debugging assistance and support with GitHub documentation.
+
+The student is responsible for reviewing, testing and understanding the submitted work. The use of GenAI is acknowledged in accordance with the coursework requirements.
+
 ## Author
 
 **Name:** Muhammad Muneeb
 
 **Project:** Pharmacy Management System
 
-## GenAI Acknowledgement
 
-ChatGPT (OpenAI) was used during development for programming guidance, explanations, debugging assistance and support with GitHub documentation.
-
-The student is responsible for reviewing, testing and understanding the submitted work. The use of GenAI is acknowledged in accordance with the coursework requirements.
